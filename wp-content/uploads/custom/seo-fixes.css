@@ -31,6 +31,51 @@ h1.qodef-m-title {
 	font-size: 15px;
 }
 
+.aurevo-related {
+	max-width: 1140px;
+	margin: 48px auto 32px;
+	padding: 28px 24px 0;
+	border-top: 1px solid rgba(0, 0, 0, 0.12);
+	text-align: center;
+	font-size: 16px;
+	line-height: 1.7;
+}
+
+.aurevo-related__title {
+	margin: 0 0 10px;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.aurevo-related p {
+	margin: 0 auto 14px;
+	max-width: 760px;
+}
+
+.aurevo-related a {
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.aurevo-related__links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px 20px;
+	margin: 0;
+	font-size: 14px;
+}
+
+.aurevo-related__links a {
+	text-decoration: none;
+}
+
+.aurevo-related__links a:hover {
+	text-decoration: underline;
+}
+
 .aurevo-enquiry {
 	display: flex;
 	flex-direction: column;
