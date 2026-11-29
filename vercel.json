@@ -19,6 +19,7 @@
     { "source": "/office-interior-design-tips", "destination": "/office-interior-design-tips/", "permanent": true },
     { "source": "/how-to-choose-the-perfect-color-palette", "destination": "/how-to-choose-the-perfect-color-palette/", "permanent": true },
     { "source": "/how-to-choosing-interior-design-company-in-malappuram", "destination": "/how-to-choosing-interior-design-company-in-malappuram/", "permanent": true },
+    { "source": "/how-to-choosing-interior-design-company-in-malappuram/index.html", "destination": "/how-to-choosing-interior-design-company-in-malappuram/", "permanent": true },
     { "source": "/portfolio/bedroom", "destination": "/portfolio/bedroom/", "permanent": true },
     { "source": "/portfolio/kitchen", "destination": "/portfolio/kitchen/", "permanent": true },
     { "source": "/portfolio/living-room", "destination": "/portfolio/living-room/", "permanent": true },
