@@ -13,14 +13,14 @@ const LOCATION_PAGES = [
     city: 'Malappuram',
     title: 'Interior design company | Interior Designers in Malappuram',
     meta:
-      'Aurevo Interiors is a leading interior design company in Malappuram with 6+ years of experience and 100+ completed projects. Transform your space with expert interior designers.',
+      'Aurevo Interiors is an interior design company in Malappuram with 6+ years of experience and 100+ completed projects. Book a consultation.',
   },
   {
     slug: 'interior-designers-in-kochi',
     city: 'Kochi',
     title: 'Interior Designers in Kochi, Ernakulam | Aurevo Interiors',
     meta:
-      'Aurevo Interiors offers expert home and office interiors in Kochi, Ernakulam, with 6+ years of experience and 100+ completed projects. Book a consultation today!',
+      'Aurevo Interiors designs homes and offices in Kochi and Ernakulam with 6+ years of experience and 100+ projects. Book a consultation today.',
   },
   {
     slug: 'interior-designers-in-kerala',
