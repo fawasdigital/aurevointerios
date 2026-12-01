@@ -5,14 +5,27 @@
 					<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <!-- Google Tag Manager -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-9F4ERH2K7S"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-9F4ERH2K7S');
+  window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+  /* Load Google tags after the first interaction (or 3.5 s after the page has loaded) so they don't slow down the first view. Events queued above are still sent. */
+  (function () {
+    var done = false;
+    function loadTags() {
+      if (done) return; done = true;
+      ['https://www.googletagmanager.com/gtag/js?id=G-9F4ERH2K7S', 'https://www.googletagmanager.com/gtm.js?id=GTM-WSKZK25S'].forEach(function (src) {
+        var s = document.createElement('script'); s.async = true; s.src = src; document.head.appendChild(s);
+      });
+    }
+    ['scroll', 'click', 'touchstart', 'keydown', 'mousemove'].forEach(function (e) {
+      window.addEventListener(e, loadTags, { once: true, passive: true });
+    });
+    window.addEventListener('load', function () { setTimeout(loadTags, 3500); });
+  })();
 </script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WSKZK25S"></script>
 <!-- End Google Tag Manager -->
 
 	<meta name="google-site-verification" content="XENVu4_LpBxbW5fxMaphCPGHX-QPzXTRmnRKxo1A-1I" />
@@ -505,8 +518,8 @@ body { background: #fffefc; }
 												</div> <!-- .search-box -->
 											</div> <!-- .search-container -->
 																					<div class="social-container widget-area">
-																	<a class="social-link instagram" target="_blank" href="https://www.instagram.com/aurevo.interiors/"></a>
-									<a class="social-link facebook" target="_blank" href="https://www.facebook.com/people/Aurevo-Interiors/61579928709182/"></a>
+																	<a class="social-link instagram" target="_blank" rel="noopener" aria-label="Aurevo Interiors on Instagram" href="https://www.instagram.com/aurevo.interiors/"></a>
+									<a class="social-link facebook" target="_blank" rel="noopener" aria-label="Aurevo Interiors on Facebook" href="https://www.facebook.com/people/Aurevo-Interiors/61579928709182/"></a>
 															</div> <!-- .social-container -->
 																	</div> <!-- .layout-medium -->
 						</div> <!-- .menu-wrap -->
@@ -837,7 +850,7 @@ body { background: #fffefc; }
 		We design modern, functional kitchens with style, durability, and smart planning.	</p>
 					</div>
 	</div>
-		<a itemprop="url" href="https://aurevointeriors.com/portfolio/kitchen/" class="qodef-m-banner-link" target="_self"></a>
+		<a itemprop="url" href="https://aurevointeriors.com/portfolio/kitchen/" class="qodef-m-banner-link" target="_self" aria-label="Kitchen interior design projects"></a>
 </div>
 				</div>
 				</div>
@@ -856,7 +869,7 @@ body { background: #fffefc; }
 		Designing elegant, comfortable living rooms that reflect your lifestyle.	</p>
 					</div>
 	</div>
-		<a itemprop="url" href="https://aurevointeriors.com/portfolio/living-room/" class="qodef-m-banner-link" target="_self"></a>
+		<a itemprop="url" href="https://aurevointeriors.com/portfolio/living-room/" class="qodef-m-banner-link" target="_self" aria-label="Living room interior design projects"></a>
 </div>
 				</div>
 				</div>
@@ -877,7 +890,7 @@ body { background: #fffefc; }
 		Creating peaceful, luxurious bedrooms with customized solutions for comfort.	</p>
 					</div>
 	</div>
-		<a itemprop="url" href="https://aurevointeriors.com/portfolio/bedroom/" class="qodef-m-banner-link" target="_self"></a>
+		<a itemprop="url" href="https://aurevointeriors.com/portfolio/bedroom/" class="qodef-m-banner-link" target="_self" aria-label="Bedroom interior design projects"></a>
 </div>
 				</div>
 				</div>
@@ -897,7 +910,7 @@ body { background: #fffefc; }
 	</p>
 					</div>
 	</div>
-		<a itemprop="url" href="https://aurevointeriors.com/portfolio/office-spaces/" class="qodef-m-banner-link" target="_self"></a>
+		<a itemprop="url" href="https://aurevointeriors.com/portfolio/office-spaces/" class="qodef-m-banner-link" target="_self" aria-label="Office space interior design projects"></a>
 </div>
 				</div>
 				</div>
@@ -929,7 +942,7 @@ body { background: #fffefc; }
 				<div class="elementor-element elementor-element-f3f8d36 elementor-widget elementor-widget-qi_addons_for_elementor_button" data-id="f3f8d36" data-element_type="widget" data-e-type="widget" data-widget_type="qi_addons_for_elementor_button.default">
 				<div class="elementor-widget-container">
 					<a class="qodef-shortcode qodef-m qodef-qi-button qodef-html--link qodef-layout--textual qodef-icon--right qodef-hover--icon-move-horizontal-short qodef-text-underline qodef-underline--left qodef-button-underline-draw" href="https://aurevointeriors.com/about-us/" target="_self">
-	<span class="qodef-m-text">Learn More</span>
+	<span class="qodef-m-text">Learn More<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> about Aurevo Interiors</span></span>
 		<span class="qodef-m-icon">
 		<span class="qodef-m-icon-inner">
 			<svg xmlns="http://www.w3.org/2000/svg" height="21" viewBox="0 0 21 21" width="21"><g fill="none" fill-rule="evenodd" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 6)"><path d="m8.5 7.5v-7h-7"></path><path d="m8.5.5-8 8"></path></g></svg>					</span>
@@ -1185,7 +1198,7 @@ body { background: #fffefc; }
 
                 
                 <span class="bdt-prime-slider-button-wrapper">
-                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
+                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> about office space interiors</span><span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
                         <polyline fill="none" stroke="#000" points="10 5 15 9.5 10 14"></polyline>
                         <line fill="none" stroke="#000" x1="4" y1="9.5" x2="15" y2="9.5"></line>
                     </svg></span></span>
@@ -1250,7 +1263,7 @@ body { background: #fffefc; }
 
                 
                 <span class="bdt-prime-slider-button-wrapper">
-                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
+                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> about living room interiors</span><span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
                         <polyline fill="none" stroke="#000" points="10 5 15 9.5 10 14"></polyline>
                         <line fill="none" stroke="#000" x1="4" y1="9.5" x2="15" y2="9.5"></line>
                     </svg></span></span>
@@ -1315,7 +1328,7 @@ body { background: #fffefc; }
 
                 
                 <span class="bdt-prime-slider-button-wrapper">
-                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
+                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> about bedroom interiors</span><span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
                         <polyline fill="none" stroke="#000" points="10 5 15 9.5 10 14"></polyline>
                         <line fill="none" stroke="#000" x1="4" y1="9.5" x2="15" y2="9.5"></line>
                     </svg></span></span>
@@ -1380,7 +1393,7 @@ body { background: #fffefc; }
 
                 
                 <span class="bdt-prime-slider-button-wrapper">
-                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
+                    <span class="bdt-prime-slider-button-text bdt-flex bdt-flex-middle bdt-flex-inline">Read More<span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"> about kitchen interiors</span><span class="bdt-slide-btn-icon"><svg width="20" height="20" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg" data-svg="arrow-right">
                         <polyline fill="none" stroke="#000" points="10 5 15 9.5 10 14"></polyline>
                         <line fill="none" stroke="#000" x1="4" y1="9.5" x2="15" y2="9.5"></line>
                     </svg></span></span>
@@ -1405,8 +1418,8 @@ body { background: #fffefc; }
 
         
                     <div class="bdt-navigation-arrows bdt-position-center-right reveal-muted">
-                <a class="bdt-prime-slider-previous" href="#" bdt-slidenav-previous bdt-slideshow-item="previous"></a>
-                <a class="bdt-prime-slider-next" href="#" bdt-slidenav-next bdt-slideshow-item="next"></a>
+                <a class="bdt-prime-slider-previous" href="#" role="button" aria-label="Previous project slide" bdt-slidenav-previous bdt-slideshow-item="previous"></a>
+                <a class="bdt-prime-slider-next" href="#" role="button" aria-label="Next project slide" bdt-slidenav-next bdt-slideshow-item="next"></a>
             </div>
         
         <div class="bdt-ps-thumbnav reveal-muted">
